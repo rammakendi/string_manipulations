@@ -1,0 +1,1 @@
+A collection of basic C++ string utility functions demonstrating operations like reversing strings, counting characters and words, palindrome checking, case conversion, whitespace replacement, anagram checking, and finding the first non-repeating character. Intended for learning and practicing fundamental string manipulation and data structures.
